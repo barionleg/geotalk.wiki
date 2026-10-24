@@ -22,6 +22,8 @@ in research (remembærung) of:
 [<img width="1400" height="713" alt="image" src="https://github.com/user-attachments/assets/88b4abfb-00ca-4c3b-8905-0cc98e3ef5d3" />
 ](https://habr.com/ru/articles/251755/)
 
+___
+
 ми**аu** сказал кошк и стал ии (AI) 
 
 
