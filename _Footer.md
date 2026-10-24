@@ -6,6 +6,6 @@ https://github.com/aibolem/kml/wiki/MOCKBA.Pu
 
 зачэм мнэ ЭтО?
 
-минэ дедушк и бабушкÅ оставили всё 
+_ минэ дедушк и бабушкÅ оставили всё 
 
 https://archive.org/details/@lev_george_twittquist_mirakli
