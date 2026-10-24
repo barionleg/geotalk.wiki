@@ -1,6 +1,6 @@
 [Welcome to the geotalk wiki!](https://github.com/barionleg/geotalk/wiki/Home)
 
-bookmärk: 20261024_nullpunktvektor_.pu
+bookmärk: 20261024_nullpunktvektor_[.pu](https://github.com/barionleg/3.142857142857143/wiki)
 
 საიდან მოვხვდი ააქ?
 
