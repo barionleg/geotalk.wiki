@@ -1,5 +1,11 @@
 [Welcome to the caifItaly by CÅ$ANÅSTRÄ MAPS wiki!](https://github.com/barionleg/caifItaly/wiki/Home/)
 
+on Physic Chemie Ski Pycckuü = Русский ( Рокский ⛰ ) КазаНашТрä, казанаштре = 🏡 дом наш 🎄 деревянный ... 
+
+ЛеоhÅRdØ Винич (ЛёвинТвёрдый 🍷içი) 
+
+
+
 composersunion.ge@musician.org
 
 
