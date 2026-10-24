@@ -26,7 +26,7 @@ ___
 
 ми**аu** сказал кошк и стал ии (AI) 
 
-
+пåчти время мазать-тофф, сказал 🌊 МорФинИст и уплыл на восток (ист = east) на аисте ... 
 ___
 
 https://barionleg.github.io/geotalk/chapter6/collection2.html
