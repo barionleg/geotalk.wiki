@@ -1,5 +1,7 @@
 [Welcome to the geotalk wiki!](https://github.com/barionleg/geotalk/wiki/Home)
 
+bookmärk: 20261024_nullpunktvektor_.pu
+
 საიდან მოვხვდი ააქ?
 
 тØ remembær:  
