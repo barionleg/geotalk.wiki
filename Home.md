@@ -1,1 +1,1 @@
-Welcome to the geotalk wiki!
+[Welcome to the geotalk wiki!](https://github.com/barionleg/geotalk/wiki/Home)
